@@ -1,5 +1,5 @@
 # MLLearning
-This is a documentation of my learning of Machine Learning course. Te details of each project is given below.
+This is a documentation of my learning of Machine Learning course. The details of each project is given below.
 
 Environment used: Google Colab
 
